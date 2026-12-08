@@ -1,7 +1,4 @@
 # The Fields of the Dead
-A mod for Baldur's Gate: Enhanced Edition
-
-# The Fields of the Dead
 A mod for Baldur's Gate: Enhanced Edition and Baldur's Gate: Enhanced Edition Trilogy (EET)
 
 ## Status
